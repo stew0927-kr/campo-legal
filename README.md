@@ -8,7 +8,7 @@
 
 문의: campo@gmail.com
 
-대상 앱: 캠포 CAMPO 0.1.0 (Android 패키지 `kr.hanyang.campo`)
+대상 앱: 캠포 CAMPO 0.1.0 (Android 패키지 `kr.campo.app`)
 
 ## 구성
 
