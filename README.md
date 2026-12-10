@@ -6,7 +6,7 @@
 - 이용약관 및 면책 고지 (국문·영문): https://stew0927-kr.github.io/campo-legal/terms.html
 - 안내 홈: https://stew0927-kr.github.io/campo-legal/
 
-문의: campo@gmail.com
+문의: stew0927@gmail.com
 
 대상 앱: 캠포 CAMPO 0.1.0 (Android 패키지 `kr.campo.app`)
 
